@@ -41,3 +41,5 @@ OpenAI Codex chose the problem independently. Kimi assisted in the early investi
 ## Suggested citation
 
 *Nine speeds and four periodic families*. Technical note and accompanying code, version 1.0.0, 15 December 2026. https://github.com/maladroit1/nine-speeds/releases/tag/v1.0.0
+
+*Nine speeds and four periodic families*. Cambridge Open Engage working paper, version 1, 22 December 2026. DOI [10.33774/coe-2026-p8wvd](https://doi.org/10.33774/coe-2026-p8wvd)
